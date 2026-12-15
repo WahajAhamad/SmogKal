@@ -1,0 +1,203 @@
+{
+ "best_model": "Gradient Boosting (tuned)",
+ "feature_set": "C + weather + twin city",
+ "features": [
+  "pm25_today",
+  "pm25_lag1",
+  "pm25_lag2",
+  "pm25_roll7",
+  "doy_sin",
+  "doy_cos",
+  "lat",
+  "lon",
+  "is_pk",
+  "temp_mean",
+  "rh_mean",
+  "wind_speed_mean",
+  "rain_sum",
+  "pressure_mean",
+  "cloud_mean",
+  "twin_pm25_today"
+ ],
+ "cv_rmse": 14.486,
+ "n_train": 13812,
+ "n_test": 5196,
+ "test_start": "2025-10-01",
+ "log": {
+  "missing_raw": 36,
+  "capped": 0,
+  "rows_dropped_for_gaps": 144
+ },
+ "metrics": {
+  "R2": 0.781,
+  "RMSE": 20.076,
+  "MAE": 13.496,
+  "same_tier": 0.715
+ },
+ "baseline_metrics": {
+  "R2": 0.781,
+  "RMSE": 20.05,
+  "MAE": 13.488,
+  "same_tier": 0.712
+ },
+ "persistence_metrics": {
+  "R2": 0.743,
+  "RMSE": 21.731,
+  "MAE": 14.375,
+  "same_tier": 0.703
+ },
+ "importance": {
+  "pm25_lag2": -0.011,
+  "doy_sin": -0.001,
+  "is_pk": 0.0,
+  "rh_mean": 0.005,
+  "temp_mean": 0.023,
+  "cloud_mean": 0.025,
+  "lat": 0.037,
+  "pm25_lag1": 0.045,
+  "lon": 0.076,
+  "pressure_mean": 0.079,
+  "wind_speed_mean": 0.299,
+  "doy_cos": 0.457,
+  "twin_pm25_today": 0.555,
+  "pm25_roll7": 0.761,
+  "rain_sum": 1.04,
+  "pm25_today": 25.757
+ },
+ "ranges": {
+  "pm25_today": [
+   19.292833333333334,
+   50.177083333333336,
+   175.29766666666666
+  ],
+  "pm25_lag1": [
+   19.292833333333334,
+   50.12916666666666,
+   175.29766666666666
+  ],
+  "pm25_lag2": [
+   19.292833333333334,
+   50.09583333333333,
+   175.29766666666666
+  ],
+  "pm25_roll7": [
+   22.66520238095238,
+   50.52529761904762,
+   162.48071428571433
+  ],
+  "doy_sin": [
+   -0.9986126020839734,
+   -0.12652781683868314,
+   0.9979887423155984
+  ],
+  "doy_cos": [
+   -0.998056320853012,
+   0.011826144619637553,
+   0.9976335468520451
+  ],
+  "lat": [
+   29.3956,
+   31.113500000000002,
+   33.5651
+  ],
+  "lon": [
+   71.5249,
+   74.6155,
+   76.7179
+  ],
+  "is_pk": [
+   0.0,
+   0.5,
+   1.0
+  ],
+  "temp_mean": [
+   9.158333333333333,
+   25.541666666666668,
+   36.191083333333324
+  ],
+  "rh_mean": [
+   22.916666666666668,
+   66.41666666666667,
+   91.08333333333333
+  ],
+  "wind_speed_mean": [
+   2.975583333333333,
+   6.983333333333332,
+   14.723833333333339
+  ],
+  "rain_sum": [
+   0.0,
+   0.0,
+   20.0
+  ],
+  "pressure_mean": [
+   947.2279166666669,
+   982.7291666666667,
+   1003.3666666666668
+  ],
+  "cloud_mean": [
+   0.0,
+   19.791666666666668,
+   97.91666666666667
+  ],
+  "twin_pm25_today": [
+   19.292833333333334,
+   50.177083333333336,
+   175.29766666666666
+  ]
+ },
+ "regime_rmse": {
+  "rest": 15.963497989228603,
+  "winter": 25.760507527658515
+ },
+ "by_country": {
+  "IN": {
+   "R2": 0.759,
+   "RMSE": 20.21,
+   "MAE": 13.566,
+   "same_tier": 0.73
+  },
+  "PK": {
+   "R2": 0.799,
+   "RMSE": 19.941,
+   "MAE": 13.427,
+   "same_tier": 0.7
+  }
+ },
+ "epa_check": {
+  "spearman": 0.2571428571428571,
+  "mean_ratio": 0.8402648326524863,
+  "table": [
+   {
+    "index": "Bahawalpur",
+    "model_AQI": 152.1,
+    "EPA_AQI": 226
+   },
+   {
+    "index": "Faisalabad",
+    "model_AQI": 212.6,
+    "EPA_AQI": 177
+   },
+   {
+    "index": "Gujranwala",
+    "model_AQI": 181.5,
+    "EPA_AQI": 221
+   },
+   {
+    "index": "Lahore",
+    "model_AQI": 188.3,
+    "EPA_AQI": 241
+   },
+   {
+    "index": "Multan",
+    "model_AQI": 181.2,
+    "EPA_AQI": 236
+   },
+   {
+    "index": "Rawalpindi",
+    "model_AQI": 135.5,
+    "EPA_AQI": 170
+   }
+  ]
+ }
+}

@@ -1,0 +1,7 @@
+model,R2,RMSE,MAE,same_tier
+Persistence (tomorrow = today),0.743,21.731,14.375,0.703
+Linear Regression (baseline),0.781,20.05,13.488,0.712
+Random Forest (default),0.78,20.134,13.621,0.712
+Gradient Boosting (default),0.78,20.137,13.571,0.712
+Random Forest (tuned),0.781,20.06,13.556,0.712
+Gradient Boosting (tuned),0.781,20.076,13.496,0.715

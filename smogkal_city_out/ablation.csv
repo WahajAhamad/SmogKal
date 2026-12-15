@@ -1,0 +1,7 @@
+features,model,R2,RMSE,MAE,same_tier
+A history only,Linear,0.774,20.402,13.631,0.712
+A history only,Gradient boosting,0.751,21.404,14.265,0.701
+B + weather,Linear,0.777,20.237,13.546,0.71
+B + weather,Gradient boosting,0.777,20.257,13.669,0.71
+C + weather + twin city,Linear,0.781,20.05,13.488,0.712
+C + weather + twin city,Gradient boosting,0.78,20.137,13.571,0.712
